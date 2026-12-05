@@ -1,7 +1,18 @@
 
 import {createRouter, createWebHistory} from 'vue-router'
 import Dashboard from '../Dashboard.vue';
+import EjemploUno from '../Ejemplo1.vue';
+import EjemploDos from '../Ejemplo2.vue';
 
+
+export const Links = [
+  {
+    name: "Ejemplo1", to:"ejemplo-1", component: EjemploUno
+  },
+  {
+    name: "Ejemplo2", to:"ejemplo-2", component: EjemploDos
+  }
+]
 export const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
@@ -9,6 +20,13 @@ export const router = createRouter({
         path: '/',
         name: 'Domus',
         component: Dashboard,
+        children: [
+          ...Links.map(route => ({
+            path: `${route.to}`,
+            name: route.name,
+            component: route.component
+          }))
+        ]
     }
   ]
 })
