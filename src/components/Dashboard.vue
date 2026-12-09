@@ -16,7 +16,7 @@ import { Links } from './router/index.ts';
     </div>
     </nav>
     <aside class="fixed hidden lg:flex flex-col h-full w-56 top-0 left-0 pt-14 flex-shink-0 bg-gray-300">
-    <div class="flex flex-col flex-1 min-h-0 border border-gray-200 bg-white pt-5 pb-4 overflow-y-auto px-1">
+    <div class="flex flex-col flex-1 min-h-0 border border-gray-200 bg-white pt-5 pb-4 overflow-y-auto px-1 lg:w-[calc(100%-14rem)]">
         <ul class="space-y-2 pl-4 pb-2">
        <li v-for="link in Links" :key="link.to">
          <RouterLink :to="`/${link.to}`">{{ link.name }}</RouterLink>

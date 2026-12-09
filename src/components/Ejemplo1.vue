@@ -1,10 +1,32 @@
 <script setup lang="ts">
+import { onMounted } from 'vue';
+import { useP5 } from '../compossables/UseP5';
+import p5 from 'p5';
 
+
+const {continens} = useP5((p:p5) => {
+ p.setup = () => {
+   p.createCanvas(640,480)
+ }
+ p.draw = () => {
+  p.background(190)
+  p.fill(255,0,0)
+  p.circle(320, 240, 50) 
+ }
+})
+
+onMounted (() =>{
+console.log(continens.value?.clientWidth)
+ if (continens.value) {
+    continens.value.style.border = '2px solid red'
+ }
+    
+})
 </script>
 <template>
-    <h1 class="text-3xl font-bold p-8 text-orange-500">
-        Ejemplo 1
-    </h1>
+    <div ref="continens">
+
+    </div>
 </template>
 
 
