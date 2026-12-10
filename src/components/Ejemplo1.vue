@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onMounted } from 'vue';
-import { useP5 } from '../compossables/useP5';
+import { useP5 } from '../composables/useP5';
 import p5 from 'p5';
 import { ref } from 'vue';
 let positionX: number
