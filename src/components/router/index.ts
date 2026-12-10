@@ -3,15 +3,19 @@ import {createRouter, createWebHistory} from 'vue-router'
 import Dashboard from '../Dashboard.vue';
 import EjemploUno from '../Ejemplo1.vue';
 import EjemploDos from '../Ejemplo2.vue';
+import PlantillaBase from '../PlantillaBase.vue';
 
 
 export const Links = [
   {
-    name: "Ejemplo1", to:"ejemplo-1", component: EjemploUno
+    name: "Plantilla base ", to:"plantilla", component: PlantillaBase
+  },
+  {
+  name: "Ejemplo1", to:"ejemplo-1", component: EjemploUno
   },
   {
     name: "Ejemplo2", to:"ejemplo-2", component: EjemploDos
-  }
+  },
 ]
 export const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
