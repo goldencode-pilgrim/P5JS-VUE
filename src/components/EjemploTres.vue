@@ -56,7 +56,7 @@ onMounted(() => {
     <div class="flex items-center gap-2">
     <label class="text-sm font-medium">Color:</label>
     <input 
-    v-model="colorElectus"
+    v-model.number="colorElectus"
     type="color" class="w-10 h-10 cursor-pointer rounded border">
     </div>
 
@@ -64,7 +64,7 @@ onMounted(() => {
     <label class="text-sm font-medium">Grosor</label>
     <input 
     v-model.number="stili"
-    type="number" value="6" min="1" max="50"class="w-10 h-10 cursor pointer rounded border px-2 py-1 text-center"
+    type="number" value="6" min="1" max="50"class="w-15 h-10 cursor pointer rounded border px-2 py-1 text-center"
     
     >
   </div>
