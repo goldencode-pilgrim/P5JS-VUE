@@ -6,6 +6,7 @@ import EjemploDos from '../Ejemplo2.vue';
 import PlantillaBase from '../PlantillaBase.vue';
 import EjemploTres from '../EjemploTres.vue';
 import EjemploCuatro from '../EjemploCuatro.vue';
+import EjemploCinco from '../EjemploCinco.vue';
 
 
 export const Links = [
@@ -23,6 +24,9 @@ export const Links = [
   },
   {
     name: "Ejemplo4", to:"ejemplo-4", component: EjemploCuatro
+  },
+   {
+    name: "Ejemplo5", to:"ejemplo-5", component: EjemploCinco
   },
 ]
 export const router = createRouter({
